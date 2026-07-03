@@ -1,0 +1,15 @@
+{
+  "name": "restock-watch",
+  "version": "1.0.0",
+  "description": "Personal shopping assistant that watches trading card product pages and alerts on in-stock at your target price",
+  "type": "module",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node src/index.js --once",
+    "test-alert": "node src/index.js --test-alert"
+  },
+  "license": "MIT"
+}

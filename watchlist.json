@@ -1,0 +1,45 @@
+{
+  "settings": {
+    "checkIntervalMinutes": 5,
+    "perStoreGapSeconds": 20,
+    "jitterSeconds": 45,
+    "realertCooldownMinutes": 360
+  },
+  "items": [
+    {
+      "id": "prismatic-etb-pokemoncenter",
+      "name": "Prismatic Evolutions Elite Trainer Box (Pokemon Center)",
+      "url": "https://www.pokemoncenter.com/product/290-87196/pokemon-tcg-scarlet-and-violet-prismatic-evolutions-elite-trainer-box",
+      "targetPrice": 49.99,
+      "enabled": true
+    },
+    {
+      "id": "prismatic-etb-bestbuy",
+      "name": "Prismatic Evolutions Elite Trainer Box (Best Buy)",
+      "url": "https://www.bestbuy.com/site/pokemon-trading-card-game-scarlet-violet-prismatic-evolutions-elite-trainer-box/6614259.p",
+      "targetPrice": 49.99,
+      "enabled": true
+    },
+    {
+      "id": "prismatic-booster-bundle-target",
+      "name": "Prismatic Evolutions Booster Bundle (Target)",
+      "url": "https://www.target.com/p/pok-mon-trading-card-game-scarlet-violet-prismatic-evolutions-booster-bundle/-/A-93954435",
+      "targetPrice": 26.99,
+      "enabled": true
+    },
+    {
+      "id": "151-booster-bundle-walmart",
+      "name": "Scarlet & Violet 151 Booster Bundle (Walmart)",
+      "url": "https://www.walmart.com/ip/Pokemon-Trading-Card-Games-Scarlet-Violet-151-Booster-Bundle/1888241352",
+      "targetPrice": 26.94,
+      "enabled": true
+    },
+    {
+      "id": "prismatic-etb-tcgplayer",
+      "name": "Prismatic Evolutions Elite Trainer Box (TCGplayer)",
+      "url": "https://www.tcgplayer.com/product/610486/pokemon-sv-prismatic-evolutions-prismatic-evolutions-elite-trainer-box",
+      "targetPrice": 49.99,
+      "enabled": true
+    }
+  ]
+}
