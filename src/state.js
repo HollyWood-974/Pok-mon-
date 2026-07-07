@@ -42,6 +42,9 @@ export function shouldAlert(state, item, result, cooldownMinutes) {
     // re-arm so the next real restock alerts again. Unknown/blocked checks
     // deliberately do NOT re-arm, to avoid duplicate pings on flaky reads.
     entry.alertedForCurrentStock = false;
+    // Also clear the "already bought this restock" marker so auto-buy can act
+    // on the next genuine restock (guards key off alertedForCurrentStock).
+    if (result.status === 'out_of_stock') delete entry.purchasedAt;
   }
 
   entry.lastStatus = result.status;
