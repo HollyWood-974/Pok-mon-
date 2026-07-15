@@ -18,6 +18,33 @@
   },
   "items": [
     {
+      "id": "pitchblack-etb-bestbuy",
+      "name": "Mega Evolution Pitch Black Elite Trainer Box (Best Buy)",
+      "url": "https://www.bestbuy.com/product/pokemon-trading-card-game-mega-evolution-pitch-black-elite-trainer-box/JJG2TL8J45",
+      "targetPrice": 49.99,
+      "autoBuy": "off",
+      "dropAt": "2026-07-17T01:00:00-04:00",
+      "enabled": true
+    },
+    {
+      "id": "pitchblack-etb-target",
+      "name": "Mega Evolution Pitch Black Elite Trainer Box (Target)",
+      "url": "https://www.target.com/p/pok-233-mon-trading-card-game-mega-evolution-pitch-black-elite-trainer-box/-/A-1011483406",
+      "targetPrice": 49.99,
+      "autoBuy": "off",
+      "dropAt": "2026-07-17T01:00:00-04:00",
+      "enabled": true
+    },
+    {
+      "id": "pitchblack-etb-pokemoncenter",
+      "name": "Mega Evolution Pitch Black Elite Trainer Box (Pokemon Center)",
+      "url": "https://www.pokemoncenter.com/product/10-10416-112/pokemon-tcg-mega-evolution-pitch-black-pokemon-center-elite-trainer-box",
+      "targetPrice": 59.99,
+      "autoBuy": "off",
+      "dropAt": "2026-07-17T01:00:00-04:00",
+      "enabled": true
+    },
+    {
       "id": "prismatic-etb-pokemoncenter",
       "name": "Prismatic Evolutions Elite Trainer Box (Pokemon Center)",
       "url": "https://www.pokemoncenter.com/product/290-87196/pokemon-tcg-scarlet-and-violet-prismatic-evolutions-elite-trainer-box",
